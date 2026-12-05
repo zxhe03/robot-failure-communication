@@ -16,6 +16,14 @@ Zixuan He · October 2026
 <img src="https://img.shields.io/badge/VLM-green"/>
 </p>
 
+<p align="center">
+  <img src="system-overview.png" width="800" alt="Overall robotic failure handling framework"/>
+</p>
+
+<p align="center">
+  <em>Overview of the robotic failure handling and explanation framework.</em>
+</p>
+
 ## Overview
 
 This research investigates how robots can anticipate potential failures, communicate them proactively, and provide context-aware explanations to support human-assisted recovery.
