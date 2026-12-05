@@ -44,6 +44,14 @@ The framework was implemented on a ROS-based Baxter robot for collaborative pick
 
 ## System Overview
 
+<p align="center">
+  <img src="human-robot-collaboration.png" width="800" alt="Human-Robot Collaboration"/>
+</p>
+
+<p align="center">
+  <em>Proactive and reactive failure communication during collaborative pick, carry, and place tasks.</em>
+</p>
+
 The framework consists of six main components:
 
 | Module | Function |
@@ -54,6 +62,14 @@ The framework consists of six main components:
 | Interactive Clarification | User intent recognition and follow-up question answering |
 | Resolution Verification | VLM-based verification of corrective actions |
 | Recovery Management | Closed-loop human-robot interaction |
+
+<p align="center">
+  <img src="communication.png" width="800" alt="Failure Communication Framework"/>
+</p>
+
+<p align="center">
+  <em>Architecture of the interactive failure communication and recovery module.</em>
+</p>
 
 ## My Contributions
 
