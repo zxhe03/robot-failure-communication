@@ -15,7 +15,11 @@ Zixuan He · October 2026
 <img src="https://img.shields.io/badge/LLM-green"/>
 <img src="https://img.shields.io/badge/VLM-green"/>
 </p>
-
+<p align="center">
+  <a href="https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-602535">
+    <img src="https://img.shields.io/badge/Thesis-Read_on_DiVA-blue?style=for-the-badge"/>
+  </a>
+</p>
 <p align="center">
   <img src="system-overview.png" width="800" alt="Overall robotic failure handling framework"/>
 </p>
